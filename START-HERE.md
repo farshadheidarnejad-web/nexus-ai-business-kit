@@ -1,54 +1,101 @@
-# NEXUS AI BUSINESS KIT — Start Here
+# START HERE — NEXUS AI BUSINESS KIT
 
-## Welcome
-NEXUS is a practical AI work system for general businesses: shops, service providers, freelancers, agencies and small teams. It helps turn repetitive tasks into repeatable workflows.
+Welcome. This kit helps a small or general business use AI for practical daily tasks without needing coding experience.
 
-## What you need
-- An AI assistant (ChatGPT or another capable assistant)
-- A short description of your business, customer and offer
-- 15–30 minutes to test one workflow
+## 1. What you need
+- An AI assistant you are permitted to use in your country and business.
+- A short description of your business, products/services and target customers.
+- Non-confidential examples of your current marketing, sales and customer-service materials.
+- 20–30 minutes per day for the first week.
 
-## The 5-step method
-1. **Give context:** explain what you sell, who you serve and where you operate.
-2. **Set the role:** tell the AI what specialist perspective to use.
-3. **Define the task:** request one clear deliverable at a time.
-4. **Set constraints:** tone, length, budget, channel, language and facts it must not invent.
-5. **Review:** check claims, prices, legal requirements and customer-facing details before publishing.
+Never paste passwords, payment-card details, government IDs, private customer records, confidential contracts or trade secrets into an AI tool unless you have verified that the tool and your organization's settings are approved for that data.
 
-## Create your business profile
-Copy and complete this profile, then paste it at the start of a new AI session.
+## 2. First setup — fill in your business brief
+
+Copy and complete this brief. Use approximate or public information only.
 
 - Business name:
-- Industry / products / services:
-- Main customer:
-- Location and service area:
-- Main customer problem:
-- Why customers choose us:
-- Typical price range (optional):
-- Brand voice (e.g. warm, expert, premium):
+- Industry:
+- Main product/service:
+- Target customer:
+- Country/market:
+- Main customer problem solved:
+- Typical price range:
+- Brand tone (friendly, expert, premium, simple, etc.):
 - Main sales channel:
-- Current business goal:
-- Claims or topics the AI must avoid:
+- Main business goal for the next 30 days:
 
-## Recommended weekly routine
-- Monday: choose one measurable business goal and plan the week.
-- Tuesday: create and schedule marketing content.
-- Wednesday: improve one sales message or follow-up.
-- Thursday: review customer questions and improve FAQs.
-- Friday: summarize results and choose one improvement.
+Save this brief. Reuse it as context in prompts, but remove sensitive details.
 
-## Quality and safety rules
-- Never ask AI to invent testimonials, credentials, statistics, customer reviews or product capabilities.
-- Do not paste passwords, private keys, wallet recovery phrases or sensitive customer data.
-- Verify current prices, laws, financial claims and platform policies using authoritative sources.
-- Obtain consent before using customer information.
-- Treat AI drafts as drafts; a person remains responsible for final decisions.
+## 3. Your first prompt
 
-## First 30-minute launch
-1. Complete the business profile above.
-2. Open the prompt library and choose one prompt relevant to your biggest bottleneck.
-3. Replace every bracketed placeholder with real business information.
-4. Ask the AI for a first draft and one improved alternative.
-5. Review the result, test it with a small audience, and record what worked.
+Paste this into your AI assistant and replace the bracketed fields:
 
-**Next:** Open [the 50-prompt library](50-PROMPTS.md).
+> Act as a practical business operations assistant. My business is [business type] serving [target customers] in [market]. We sell [product/service]. Our main goal is [goal]. Ask me up to five important questions, one at a time, if essential information is missing. Then create a realistic 7-day action plan with daily tasks, expected outputs and simple success measures. Do not invent market facts, customer testimonials, prices or legal requirements. Clearly label assumptions.
+
+## 4. Seven-day launch plan
+
+### Day 1 — Understand the business
+Complete the business brief. Ask AI to identify the three most important customer problems your offer solves. Check the answer against real customer feedback.
+
+**Deliverable:** one-page business summary.
+
+### Day 2 — Clarify the offer
+Create a plain-language product/service description, benefits, limitations and a clear call to action. Do not make claims you cannot prove.
+
+**Deliverable:** one approved offer description.
+
+### Day 3 — Prepare marketing
+Draft three social posts, one short email and a simple content calendar. Edit for accuracy and brand voice.
+
+**Deliverable:** one week of draft content.
+
+### Day 4 — Improve sales
+Draft a discovery-question list, a quotation outline and polite follow-up messages.
+
+**Deliverable:** a reusable sales conversation kit.
+
+### Day 5 — Improve customer care
+Create answers to the ten most common questions. Add an escalation rule for complaints, refunds, safety issues and unusual requests.
+
+**Deliverable:** a first FAQ and response library.
+
+### Day 6 — Organize operations
+Document one repetitive process as a checklist. Ask AI to find unclear steps, missing owners and risks.
+
+**Deliverable:** one standard operating procedure (SOP).
+
+### Day 7 — Review and choose
+Review what was actually used. Track time saved, leads contacted, replies received and customer feedback. Choose one improvement for the next week.
+
+**Deliverable:** a simple weekly review.
+
+## 5. A reliable way to work with prompts
+
+1. Give context: business type, customer and goal.
+2. State the task: what should be created or analyzed?
+3. Set constraints: length, tone, format, language and exclusions.
+4. Request a useful structure: table, checklist, script or draft.
+5. Ask the assistant to mark assumptions and unknowns.
+6. Verify all facts, prices, dates, links and claims.
+7. Edit the result before publishing or sending.
+
+## 6. Measure results
+
+Use a simple weekly scorecard:
+
+| Measure | This week | Previous week |
+|---|---:|---:|
+| Qualified enquiries | | |
+| Quotes sent | | |
+| Sales won | | |
+| Customer response time | | |
+| Content pieces published | | |
+| Hours spent on repetitive tasks | | |
+| Customer issues resolved | | |
+
+Do not treat AI-generated estimates as actual business results. Enter real observed numbers.
+
+## 7. What this kit does not do
+
+This is a set of educational resources and templates. It does not automatically connect to your accounts, send messages, process payments, guarantee sales or replace professional legal, tax, financial or security advice.
